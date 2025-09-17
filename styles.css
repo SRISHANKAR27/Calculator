@@ -1,0 +1,41 @@
+.calc
+{ 
+    text-align: right;
+    border-radius: 30px;
+}
+button
+{
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    font-size: medium;
+}
+table
+{
+    width: 300px;
+    height: 400px;
+    margin-top: 250px;
+    margin-left: 800px;
+    border-radius: 30px;
+    box-shadow: 5px 5px 10px;
+    background-color:rgb(116, 96, 72);
+}
+input
+{
+    width: 300px;
+    height: 80px;
+    border-style: solid;
+    background-color:azure;
+    font-size:x-large;
+    
+}
+body
+{
+    background-image: url(background.png);
+    background-size: 1475px 925px;
+    background-repeat: no-repeat;
+}
+button:hover{
+    background-color: azure;
+    transition: 0.3s;
+}
